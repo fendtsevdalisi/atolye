@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atölye</title>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <canvas id="overlay"></canvas>
+    <div id="labels"></div>
+    <video id="cam" playsinline muted></video>
+    <pre id="hud"></pre>
+    <div id="toast"></div>
+    <div id="tool"></div>
+    <div id="teach" class="hidden"></div>
+    <div id="help">
+      <b>El komutları</b>
+      <div><span>☝️ İşaret parmağıyla çiz, sonda parmağı tut</span><em>şekil düzelir</em></div>
+      <div><span>☝️ Çiz, elini aç</span><em>çizim olduğu gibi kalır</em></div>
+      <div><span>H · 🤏 Tek el kıstır, oynat</span><em>ortamı döndürür</em></div>
+      <div><span>H · 👆 L yap, bekle, parmakları aç/kapa</span><em>ortam küçülür/büyür</em></div>
+      <div><span>H · 🤏 Şeklin üstünde 2 / 3 kez dokun</span><em>seçer / kilitler</em></div>
+      <div><span>H · 🤏🤏 İki el: aç/kapa, çevir</span><em>seçili şekli büyütür, döndürür</em></div>
+      <div><span>0</span><em>görünümü sıfırla</em></div>
+      <div><span>Ç · H</span><em>çizim aracı · döndür/büyüt aracı</em></div>
+      <div><span>T</span><em>öğretme kipi (bana el hareketlerini öğret)</em></div>
+      <div><span>Ctrl+Z · Delete · C · Y</span><em>geri al · sil · kamera değiştir · yardımı gizle</em></div>
+    </div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>
